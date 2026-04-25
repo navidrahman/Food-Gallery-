@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightgoldenrodyellow;display: flex;
+            flex-direction: column;
+        }
+        header{
+            background-color: wheat;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        header h1{
+            color: brown;
+            font-size: 36px;
+        }
+        header p{
+            color: brown;         
+            opacity: 0.75;
+            margin-top: 0;
+        }
+        main{
+            padding: 32px 20px;
+            font-size: 18px;
+            background-color: wheat;
+            color: black;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        
+        
+        .gallery{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        } 
+        .gallery h3{
+            font-size: 20px;
+            text-align: center;
+            gap: 10px;
+        }
+        .card{
+            width: 200px;
+            height: 300px;
+            border: 1px solid #bc4e4e;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 10px;
+            box-shadow: 1px 6px 15px rgba(0, 0, 0, 0.3);
+            background-color: whitesmoke;
+        }
+        .card img{
+            width: 100%;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Taste of Paradise</h1> 
+        <p>Discover the flavors of the world</p>
+    </header>
+    <main>
+        Our food gallery is a visual feast for the senses, showcasing a delectable array of dishes from around the world. Each image captures the vibrant colors, intricate details, and mouthwatering presentation of our culinary creations. From sizzling street food to elegant fine dining, our gallery invites you to explore the diverse flavors and cultures that inspire our menu. Whether you're a food enthusiast or simply looking for inspiration for your next meal, our gallery is sure to tantalize your taste buds and ignite your culinary imagination.
+    </main>
+    <main class="gallery">
+        <section>
+            <h3>
+                Mexican Food
+            </h3>
+        
+            <div class="card">
+                <img src="https://www.thecookierookie.com/wp-content/uploads/2024/05/street-tacos-recipe-2.jpg" alt="Mexican Food" width="300px" height="200px">
+                <p>Mexican Tacos</p>
+                <span>$12.99</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/mexican-pizza-240-1547837679.jpg?crop=0.668xw:1.00xh;0.200xw,0&resize=1200:*"
+                    alt="Mexican Food" width="300px" height="200px">
+                <p>Mexican Pizza</p>
+                <span>$15.99</span>
+                <button>Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://easyweeknightrecipes.com/wp-content/uploads/2022/01/ip-mexican-rice-10.jpg"
+                    alt="Mexican Food" width="300px" height="200px">
+                <p>Mexican Rice</p>
+                <span>$10.99</span>
+                <button>Order Now</button>
+            </div>
+        </section>
+
+        <section>
+            <h3>
+                Italian Food
+            </h3>
+        
+            <div class="card">
+                <img src="https://grandbaby-cakes.com/wp-content/uploads/2013/10/Neopolitan-Pizza-Dough-2low.jpg" alt="Italian Food" width="300px" height="200px">
+                <p>Neopolitan Pizza</p>
+                <span>$14.99</span>
+                <button>Order Now</button>
+            </div>
+        
+            </div>
+            <div class="card">
+                <img src="https://familystylefood.com/wp-content/uploads/2022/07/Italian-Meat-Sauce-Pasta.jpg" alt="Italian Food"
+                    width="300px" height="200px">
+                <p>Italian Meat Sauce Pasta</p>
+                <span>$12.99</span>
+                <button>Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://www.mondialframec.com/admin/public/news/c2388cab3a6a2149c4b1cb7b43758f53/thumb999_cover_1626165772_1626165772.jpg"
+                alt="Italian Food" width="300px" height="200px">
+                <p>Italian Gelato</p>
+                <span>$6.99</span>
+                <button>Order Now</button>
+            </div>
+        </section>
+
+        <section>
+                <h3>
+                    Japanese Food
+                </h3>
+        
+                <div class="card">
+                    <img src="https://img-cdn.publive.online/fit-in/1200x675/filters:format(webp)/sanjeev-kapoor/media/media_files/2025/08/05/fried-sushi-yt-2025-08-05-11-37-18.jpg"
+                        alt="Japanese Food" width="300px" height="200px">
+                    <p>Japanese Sushi</p>
+                    <span>$18.99</span>
+                    <button>Order Now</button>
+                </div>
+        
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbVR-XyljR0ZGbVnQAIclUR_OFs3XOmfU_e5ToklD_3loOFoHVfdG_c6cITI1UWLKbTSUc17d-KbV6Luv5j5UPmgiguBg3rCwKSS2hxw&s=1000"
+                        alt="Japanese Food" width="300px" height="200px">
+                    <p>Japanese Ramen</p>
+                    <span>$12.99</span>
+                    <button>Order Now</button>
+                </div>
+                <div class="card">
+                    <img src="https://img.taste.com.au/ZT9GGty1/taste/2016/11/tempura-49031-1.jpeg"
+                        width="300px" height="200px">
+                    <p>Japanese Tempura</p>
+                    <span>$14.99</span>
+                    <button>Order Now</button>
+                </div>
+        </section>
+
+        <section>
+            <h3>
+                Chinese Food
+            </h3>
+        
+            <div class="card">
+                <img src="https://www.seriouseats.com/thmb/CaR7btHrJgEO3OKZD1Z_795VmII=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__2011__07__2021-02-12-Mapo-Tofu-MHOM-10-804db1211f1d47dbae505341d1e7b994.jpg"
+                    alt="Chinese Food" width="300px" height="200px">
+                <p>Mapo Tofu</p>
+                <span>$12.99</span>
+                <button>Order Now</button>
+            </div>
+        
+            </div>
+            <div class="card">
+                <img src="https://www.onceuponachef.com/images/2018/05/Kung-Pao-Chicken-16-760x938.jpg"
+                     alt="Chinese Food" width="300px" height="200px">
+                <p>Kung Pao Chicken</p>
+                <span>$14.99</span>
+                <button>Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://www.jocooks.com/wp-content/uploads/2023/01/szechuan-chicken-1-7.jpg"
+                    alt="Chinese Food" width="300px" height="200px">
+                <p>Szechuan Chicken</p>
+                <span>$16.99</span>
+                <button>Order Now</button>
+            </div>
+        </section>
+
+        <section>
+            <h3>
+                Special Ice Creams
+            </h3>
+        
+            <div class="card">
+                <img src="https://confidentials.com/uploads/imager/0fac0e516807d9fa9ceb31c6b6b15b66/993170/f99fcc6c6339a74a4040136ce9ee638f.jpg"
+                    alt="Special Ice Cream" width="300px" height="200px">
+                <p>Chimney Cake Ice Cream</p>
+                <span>$8.99</span>
+                <button>Order Now</button>
+            </div>
+        
+            </div>
+            <div class="card">
+                <img src="https://www.thekitchenmaus.com/wp-content/uploads/2016/06/spaghetto_ice_cream_6414.jpg" alt="Special Ice Cream"
+                    width="300px" height="200px">
+                <p>Spaghetto Ice Cream</p>
+                <span>$8.99</span>
+                <button>Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://kirbiecravings.com/wp-content/uploads/2016/09/mochi-ice-cream-033-261x348.jpg" alt="Japanese Food"
+                    width="300px" height="200px">
+                <p>Japanese Mochi Ice Cream</p>
+                <span>$8.99</span>
+                <button>Order Now</button>
+            </div>
+        </section>
+
+
+            
+        </section>
+
+
+
+    </main>
+</body>
+</html>
